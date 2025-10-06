@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <title>Vision Studios Codes - Portefølje</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+  <ul class="navbar">
+    <li class="forside"><a href="#">Forside</a></li>
+    <div class="nav-links">
+      <li><a href="#applab">AppLab</a></li>
+      <li><a href="#about">Zakaria</a></li>
+      <li><a href="#nielsbrock">Niels Brock</a></li>
+      <li><a href="#jsopgaver">JS Opgaver</a></li> <!-- NYT LINK -->
+    </div>
+  </ul>
+</nav>
+  <header>
+    <h1>Zakaria - IT Project</h1>
+    <p>Mine IT-projekter & erfaringer</p>
+    <img src="IMG_5921.jpg" alt="Portfolio" width="500" height="600">
+  </header>
+
+  <div class="content">
+    <!-- AppLab projekt -->
+    <section id="applab">
+      <h2>Mit AppLab Projekt</h2>
+      <p>Her kan du se mit AppLab-projekt fra 1.g.
+I projektet har jeg skabt små spil og interaktive apps, hvor jeg har arbejdet med logik, animationer og programmering på en kreativ måde.</p>
+      <!-- Udskift src med din AppLab embed kode -->
+<iframe width="392" height="620" style="border: 0px;" src="https://studio.code.org/projects/applab/cyuMcMHzr1ZTLjixhp_Cht5xhh4SQN4TiYUabSpADik/embed"></iframe>
+    </section>
+
+    <!-- Om mig & andre projekter -->
+    <section id="about">
+      <h2>Om mig</h2>
+      <ul>
+        <li>Zakaria Farah</li>
+        <li>Arbejdet med HTML, CSS, databaser og AppLab-programmering</li>
+        <li>God erfaring med at bygge hjemmesider, små spil og apps</li>
+      </ul>
+    </section>
+
+    <!-- Niels Brock oplevelse -->
+    <section id="nielsbrock">
+      <h2>Min tid på Niels Brock</h2>
+      <p>På Niels Brock har jeg lært om IT og teamwork. Gennem projekter med andre elever har jeg fået erfaring med programmering, problemløsning og samarbejde, hvilket har styrket mine IT-færdigheder.</p>
+      <img src="dit-billede.jpg" alt="">
+      
+      <h3>Niels Brocks YouTube</h3>
+      <!-- Udskift src med YouTube embed kode -->
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/cGBz-LExX3Q?si=q1SMWZxSSU1Z0hAB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+
+    <!-- JavaScript Opgaver Sektion -->
+    <section id="jsopgaver">
+      <h2>JavaScript Opgaver</h2>
+
+      <!-- 1. Skift tekst ved klik på knap -->
+      <h3>1. Skift tekst ved klik på knap</h3>
+      <p id="tekstAfsnit">Dette er den oprindelige tekst.</p>
+      <button onclick="skiftTekst()">Skift tekst</button>
+
+      <!-- 2. Skift baggrundsfarve -->
+      <h3>2. Skift baggrundsfarve</h3>
+      <button onclick="skiftBaggrund()">Skift baggrundsfarve</button>
+
+      <!-- 3. Vis/Skjul et element -->
+      <h3>3. Vis/Skjul et element</h3>
+      <button onclick="visSkjul()">Vis/Skjul afsnit</button>
+      <p id="skjulAfsnit">Dette afsnit kan skjules og vises.</p>
+
+      <!-- 4. Simpel tæller -->
+      <h3>4. Simpel tæller</h3>
+      <button onclick="tælNed()">-</button>
+      <span id="tæller">0</span>
+      <button onclick="tælOp()">+</button>
+
+      <!-- 5. Live tegnoptælling -->
+      <h3>5. Live tegnoptælling</h3>
+      <input type="text" id="tegnInput" oninput="tegnTælling()">
+      <p>Antal tegn: <span id="tegnAntal">0</span></p>
+
+      <!-- 6. Vis tekst fra inputfelt -->
+      <h3>6. Vis tekst fra inputfelt</h3>
+      <input type="text" id="visInput">
+      <button onclick="visTekst()">Vis tekst</button>
+      <p id="visAfsnit"></p>
+    </section>
+  </div>
+</body>
+</html>

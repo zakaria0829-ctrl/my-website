@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Opgaver</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="opgaver.js" defer></script>
+</head>
+<body>
+  <h1>JavaScript Opgaver</h1>
+
+  <!-- 1. Skift tekst ved klik på knap -->
+  <section>
+    <h2>1. Skift tekst ved klik på knap</h2>
+    <p id="tekstAfsnit">Dette er den oprindelige tekst.</p>
+    <button onclick="skiftTekst()">Skift tekst</button>
+  </section>
+
+  <!-- 2. Skift baggrundsfarve -->
+  <section>
+    <h2>2. Skift baggrundsfarve</h2>
+    <button onclick="skiftBaggrund()">Skift baggrundsfarve</button>
+  </section>
+
+  <!-- 3. Vis/Skjul et element -->
+  <section>
+    <h2>3. Vis/Skjul et element</h2>
+    <button onclick="visSkjul()">Vis/Skjul afsnit</button>
+    <p id="skjulAfsnit">Dette afsnit kan skjules og vises.</p>
+  </section>
+
+  <!-- 4. Simpel tæller -->
+  <section>
+    <h2>4. Simpel tæller</h2>
+    <button onclick="tælNed()">-</button>
+    <span id="tæller">0</span>
+    <button onclick="tælOp()">+</button>
+  </section>
+
+  <!-- 5. Live tegnoptælling -->
+  <section>
+    <h2>5. Live tegnoptælling</h2>
+    <input type="text" id="tegnInput" oninput="tegnTælling()">
+    <p>Antal tegn: <span id="tegnAntal">0</span></p>
+  </section>
+
+  <!-- 6. Vis tekst fra inputfelt -->
+  <section>
+    <h2>6. Vis tekst fra inputfelt</h2>
+    <input type="text" id="visInput">
+    <button onclick="visTekst()">Vis tekst</button>
+    <p id="visAfsnit"></p>
+  </section>
+</body>
+</html>
